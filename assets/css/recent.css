@@ -1,0 +1,68 @@
+.megv-sa-recent {
+	clear: both;
+	box-sizing: border-box;
+	width: 100%;
+	margin-top: 2em;
+	margin-bottom: 2em;
+}
+
+.megv-sa-recent[hidden] {
+	display: none;
+}
+
+.megv-sa-recent__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+.megv-sa-recent__title {
+	margin: 0;
+	font-size: 1.25rem;
+}
+
+.megv-sa-recent__clear {
+	min-height: 44px;
+	min-width: 44px;
+	padding: 0 8px;
+	border: 0;
+	background: none;
+	color: inherit;
+	font: inherit;
+	font-size: 0.875rem;
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+.megv-sa-recent ul.megv-sa-recent__list {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(130px, 100%), 1fr));
+	gap: 16px;
+	margin: 12px 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.megv-sa-recent__list li {
+	min-width: 0;
+	max-width: 260px;
+	margin: 0;
+}
+
+.megv-sa-recent__list a {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	color: inherit;
+	text-decoration: none;
+	overflow-wrap: break-word;
+}
+
+.megv-sa-recent__list img {
+	width: 100%;
+	height: auto;
+	aspect-ratio: 1;
+	object-fit: cover;
+}

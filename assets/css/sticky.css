@@ -1,0 +1,89 @@
+.megv-sa-bar {
+	position: fixed;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	z-index: 80;
+	box-sizing: border-box;
+	background: var(--wp--preset--color--base, #fff);
+	color: var(--wp--preset--color--contrast, #111);
+	border-top: 1px solid rgba(128, 128, 128, 0.35);
+	box-shadow: 0 -4px 14px rgba(0, 0, 0, 0.08);
+	padding: 8px max(12px, env(safe-area-inset-right, 0px)) calc(8px + env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px));
+}
+
+.megv-sa-bar[hidden] {
+	display: none;
+}
+
+.megv-sa-bar__inner {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	max-width: 1200px;
+	margin: 0 auto;
+}
+
+.megv-sa-bar img.megv-sa-bar__image {
+	flex: 0 0 auto;
+	width: 44px;
+	height: 44px;
+	margin: 0;
+	object-fit: cover;
+}
+
+.megv-sa-bar__text {
+	display: flex;
+	flex: 1 1 auto;
+	flex-direction: column;
+	min-width: 0;
+	line-height: 1.3;
+}
+
+.megv-sa-bar__name {
+	overflow: hidden;
+	font-weight: 600;
+	font-size: 0.9375rem;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.megv-sa-bar .megv-sa-bar__price {
+	margin: 0;
+	overflow: hidden;
+	font-size: 0.875rem;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.megv-sa-bar .megv-sa-bar__button {
+	flex: 0 0 auto;
+	box-sizing: border-box;
+	max-width: 45%;
+	min-height: 44px;
+	margin: 0;
+	padding: 8px 18px;
+	font-size: 0.9375rem;
+	line-height: 1.2;
+}
+
+@media (max-width: 420px) {
+	.megv-sa-bar__inner {
+		gap: 8px;
+	}
+
+	.megv-sa-bar img.megv-sa-bar__image {
+		display: none;
+	}
+
+	.megv-sa-bar .megv-sa-bar__button {
+		padding-right: 12px;
+		padding-left: 12px;
+	}
+}
+
+@media print {
+	.megv-sa-bar {
+		display: none;
+	}
+}

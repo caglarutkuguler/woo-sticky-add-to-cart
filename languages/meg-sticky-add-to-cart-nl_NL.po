@@ -1,0 +1,358 @@
+# Copyright (C) 2026 MEG Venture
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MEG Sticky Add to Cart & Delivery Date for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/meg-sticky-add-to-cart\n"
+"POT-Creation-Date: 2026-12-27T03:25:08+03:00\n"
+"PO-Revision-Date: 2026-12-27 00:32+0300\n"
+"Last-Translator: MEG Venture\n"
+"Language-Team: nl_NL\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: meg-sticky-add-to-cart\n"
+"X-Generator: polib\n"
+
+#. Plugin Name of the plugin
+#: meg-sticky-add-to-cart.php
+msgid "MEG Sticky Add to Cart & Delivery Date for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: meg-sticky-add-to-cart.php
+msgid ""
+"Sticky add to cart bar, estimated delivery date, recently viewed products "
+"and a back to top button. Each one is switched on separately."
+msgstr ""
+"Vaste balk om toe te voegen aan de winkelwagen, geschatte bezorgdatum, "
+"recent bekeken producten en een knop om terug naar boven te gaan. Elke "
+"functie schakel je apart in."
+
+#. Author of the plugin
+#: meg-sticky-add-to-cart.php
+msgid "MEG Venture"
+msgstr ""
+
+#. Author URI of the plugin
+#: meg-sticky-add-to-cart.php
+msgid "https://megventure.com"
+msgstr ""
+
+#: includes/class-back-to-top.php:60
+msgid "Back to top"
+msgstr "Terug naar boven"
+
+#. translators: date format of the delivery estimate, see
+#. https://www.php.net/manual/datetime.format.php
+#: includes/class-delivery.php:238
+msgid "D, j M"
+msgstr "D j M"
+
+#. translators: %s: date.
+#: includes/class-delivery.php:243
+#, php-format
+msgid "Estimated delivery: %s"
+msgstr "Geschatte bezorging: %s"
+
+#. translators: 1: earliest date, 2: latest date.
+#: includes/class-delivery.php:247
+#, php-format
+msgid "Estimated delivery: %1$s – %2$s"
+msgstr "Geschatte bezorging: %1$s – %2$s"
+
+#: includes/class-delivery.php:266
+msgid "Extra preparation days"
+msgstr "Extra voorbereidingsdagen"
+
+#: includes/class-delivery.php:270
+msgid ""
+"Added to the preparation days of the delivery estimate, for example for made"
+" to order goods."
+msgstr ""
+"Wordt opgeteld bij de voorbereidingsdagen van de geschatte bezorging, "
+"bijvoorbeeld voor producten die op bestelling worden gemaakt."
+
+#: includes/class-delivery.php:282
+msgid "Delivery estimate"
+msgstr "Schatting bezorging"
+
+#: includes/class-delivery.php:284
+msgid "Do not show it for this product"
+msgstr "Niet tonen voor dit product"
+
+#: includes/class-delivery.php:306
+msgid "Extra preparation days must be a whole number from 0 to 365."
+msgstr "Extra voorbereidingsdagen moeten een geheel getal van 0 tot 365 zijn."
+
+#: includes/class-recently-viewed.php:96
+msgid "Recently viewed"
+msgstr "Recent bekeken"
+
+#: includes/class-recently-viewed.php:97
+msgid "Clear list"
+msgstr "Lijst leegmaken"
+
+#: includes/class-settings.php:73
+msgid "Sticky cart & delivery date"
+msgstr "Vaste winkelwagen & bezorgdatum"
+
+#. translators: 1: field name, 2: lowest value, 3: highest value.
+#: includes/class-settings.php:97
+#, php-format
+msgid ""
+"%1$s must be a whole number from %2$d to %3$d. The previous value was kept."
+msgstr ""
+"%1$s moet een geheel getal van %2$d tot %3$d zijn. De vorige waarde is "
+"behouden."
+
+#: includes/class-settings.php:108
+msgid ""
+"Enter the cut-off time as HH:MM, for example 14:00. The previous value was "
+"kept."
+msgstr ""
+"Voer het sluitingstijdstip in als HH:MM, bijvoorbeeld 14:00. De vorige "
+"waarde is behouden."
+
+#. translators: %s: the lines that were not understood.
+#: includes/class-settings.php:124
+#, php-format
+msgid "These holiday lines are not dates and were left out: %s"
+msgstr "Deze regels met feestdagen zijn geen datums en zijn weggelaten: %s"
+
+#: includes/class-settings.php:171
+msgid "Sticky add to cart bar"
+msgstr "Vaste balk voor in winkelwagen"
+
+#: includes/class-settings.php:171
+msgid ""
+"A bar at the bottom of the product page that appears once the visitor has "
+"scrolled past the add to cart button."
+msgstr ""
+"Een balk onderaan de productpagina die verschijnt zodra de bezoeker voorbij "
+"de knop om toe te voegen aan de winkelwagen heeft gescrold."
+
+#: includes/class-settings.php:172 includes/class-settings.php:186
+#: includes/class-settings.php:229 includes/class-settings.php:235
+msgid "Enable"
+msgstr "Inschakelen"
+
+#: includes/class-settings.php:172
+msgid "Show the sticky bar on product pages"
+msgstr "Vaste balk tonen op productpagina’s"
+
+#: includes/class-settings.php:174
+msgid "Screens"
+msgstr "Schermen"
+
+#: includes/class-settings.php:179
+msgid "All screen sizes"
+msgstr "Alle schermformaten"
+
+#: includes/class-settings.php:180
+msgid "Only screens up to 782 px wide"
+msgstr "Alleen schermen tot 782 px breed"
+
+#: includes/class-settings.php:185
+msgid "Estimated delivery date"
+msgstr "Geschatte bezorgdatum"
+
+#: includes/class-settings.php:185
+msgid ""
+"Shown under the add to cart button of products that are shipped and in "
+"stock. It is an estimate from the rules below, not a promise from a carrier."
+" Every visitor sees the same dates: they do not change with the country, the"
+" shipping zone or the shipping method, so set the transit days for the "
+"slowest area you ship to, or say so in your shipping policy. The time zone "
+"is the one in Settings > General."
+msgstr ""
+"Wordt getoond onder de knop om toe te voegen aan de winkelwagen bij "
+"verzonden producten die op voorraad zijn. Het is een schatting op basis van "
+"de onderstaande regels, geen belofte van een vervoerder. Elke bezoeker ziet "
+"dezelfde data: ze veranderen niet met het land, de verzendzone of de "
+"verzendmethode. Stel daarom de transittijd in voor het langzaamste gebied "
+"waarnaar u verzendt, of vermeld dit in uw verzendbeleid. De tijdzone is die "
+"onder Instellingen > Algemeen."
+
+#: includes/class-settings.php:186
+msgid "Show an estimated delivery date"
+msgstr "Een geschatte bezorgdatum tonen"
+
+#: includes/class-settings.php:188
+msgid "Order cut-off time"
+msgstr "Sluitingstijd bestellingen"
+
+#: includes/class-settings.php:189
+msgid ""
+"Orders from this time on count from the next dispatch day. Format HH:MM."
+msgstr ""
+"Bestellingen vanaf dit tijdstip tellen mee vanaf de volgende verzenddag. "
+"Formaat HH:MM."
+
+#: includes/class-settings.php:199
+msgid "Days you send orders"
+msgstr "Dagen waarop u bestellingen verstuurt"
+
+#: includes/class-settings.php:207
+msgid "Days parcels are delivered"
+msgstr "Dagen waarop pakketten worden bezorgd"
+
+#: includes/class-settings.php:214
+msgid "Preparation days"
+msgstr "Voorbereidingsdagen"
+
+#: includes/class-settings.php:214
+msgid ""
+"Dispatch days needed before an order leaves. 0 sends orders placed before "
+"the cut-off the same day."
+msgstr ""
+"Voorbereidingsdagen die nodig zijn voordat een bestelling de deur uit gaat. "
+"Bij 0 gaan bestellingen die vóór de sluitingstijd zijn geplaatst dezelfde "
+"dag weg."
+
+#: includes/class-settings.php:215
+msgid "Shortest transit (days)"
+msgstr "Kortste transittijd (dagen)"
+
+#: includes/class-settings.php:216
+msgid "Longest transit (days)"
+msgstr "Langste transittijd (dagen)"
+
+#: includes/class-settings.php:216
+msgid ""
+"If this is smaller than the shortest transit, the shortest transit is used."
+msgstr ""
+"Is deze waarde kleiner dan de kortste transittijd, dan wordt de kortste "
+"transittijd gebruikt."
+
+#: includes/class-settings.php:218
+msgid "Holidays"
+msgstr "Feestdagen"
+
+#: includes/class-settings.php:219
+msgid ""
+"One date per line. 2027-04-23 is one day, 12-25 repeats every year. Nothing "
+"is sent or delivered on these days."
+msgstr ""
+"Één datum per regel. 2027-04-23 geldt voor één dag, 12-25 herhaalt zich elk "
+"jaar. Op deze dagen wordt niets verstuurd of bezorgd."
+
+#: includes/class-settings.php:228
+msgid "Recently viewed products"
+msgstr "Recent bekeken producten"
+
+#: includes/class-settings.php:228
+msgid ""
+"The list is kept in the browser of the visitor, not on your site. It also "
+"works with full page caching. Use the shortcode [megv_recently_viewed] to "
+"place it on other pages."
+msgstr ""
+"De lijst wordt bewaard in de browser van de bezoeker, niet op uw site. Hij "
+"werkt ook met volledige paginacaching. Gebruik de shortcode "
+"[megv_recently_viewed] om de lijst op andere pagina’s te plaatsen."
+
+#: includes/class-settings.php:229
+msgid "Show recently viewed products"
+msgstr "Recent bekeken producten tonen"
+
+#: includes/class-settings.php:230
+msgid "Product pages"
+msgstr "Productpagina’s"
+
+#: includes/class-settings.php:230
+msgid "Add the list to product pages automatically"
+msgstr "De lijst automatisch aan productpagina’s toevoegen"
+
+#: includes/class-settings.php:231
+msgid "Number of products"
+msgstr "Aantal producten"
+
+#: includes/class-settings.php:234
+msgid "Back to top button"
+msgstr "Knop ‘Terug naar boven’"
+
+#: includes/class-settings.php:235
+msgid "Show a back to top button"
+msgstr "Een knop ‘Terug naar boven’ tonen"
+
+#: includes/class-settings.php:236
+msgid "Reading progress"
+msgstr "Leesvoortgang"
+
+#: includes/class-settings.php:236
+msgid "Draw a ring around the button that fills as the page is read"
+msgstr ""
+"Teken een ring rond de knop die vol loopt terwijl de pagina wordt gelezen"
+
+#: includes/class-settings.php:238
+msgid "Side"
+msgstr "Zijde"
+
+#: includes/class-settings.php:243
+msgid "Right"
+msgstr "Rechts"
+
+#: includes/class-settings.php:244
+msgid "Left"
+msgstr "Links"
+
+#: includes/class-settings.php:247
+msgid "Appear after scrolling (px)"
+msgstr "Verschijnt na scrollen (px)"
+
+#: includes/class-settings.php:249
+msgid "Button colour"
+msgstr "Kleur van de knop"
+
+#: includes/class-settings.php:256
+msgid "Arrow colour"
+msgstr "Kleur van de pijl"
+
+#: includes/class-settings.php:264
+msgid "Uninstall"
+msgstr "Verwijderen"
+
+#: includes/class-settings.php:265
+msgid "Data"
+msgstr "Gegevens"
+
+#: includes/class-settings.php:265
+msgid ""
+"Delete these settings and the delivery fields of products when the plugin is"
+" deleted"
+msgstr ""
+"Deze instellingen en de bezorgvelden van producten verwijderen wanneer de "
+"plugin wordt verwijderd"
+
+#: includes/class-settings.php:360
+msgid "Settings"
+msgstr "Instellingen"
+
+#: includes/class-settings.php:376
+msgid ""
+"If \"Recently viewed products\" is on, your browser keeps the numbers of the"
+" last products you opened (in local storage) and sends them to this shop to "
+"show the list. The shop does not store them. \"Clear list\" removes them."
+msgstr ""
+"Als ‘Recent bekeken producten’ aan staat, bewaart uw browser de nummers van "
+"de laatst geopende producten (in lokale opslag) en stuurt die naar deze "
+"winkel om de lijst te tonen. De winkel slaat ze niet op. ‘Lijst leegmaken’ "
+"verwijdert ze."
+
+#: includes/class-sticky-bar.php:78
+msgid "Choose options"
+msgstr "Opties kiezen"
+
+#: includes/class-sticky-bar.php:83
+msgid "Add to cart"
+msgstr "Toevoegen aan winkelwagen"
+
+#: meg-sticky-add-to-cart.php:182
+msgid ""
+"MEG Sticky Add to Cart & Delivery Date for WooCommerce needs WooCommerce to "
+"be installed and active."
+msgstr ""
+"MEG Sticky Add to Cart & Delivery Date for WooCommerce vereist dat "
+"WooCommerce is geïnstalleerd en actief is."

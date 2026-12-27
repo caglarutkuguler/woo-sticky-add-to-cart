@@ -1,0 +1,350 @@
+# Copyright (C) 2026 MEG Venture
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MEG Sticky Add to Cart & Delivery Date for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/meg-sticky-add-to-cart\n"
+"POT-Creation-Date: 2026-12-27T03:25:08+03:00\n"
+"PO-Revision-Date: 2026-12-27 00:32+0300\n"
+"Last-Translator: MEG Venture\n"
+"Language-Team: tr_TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: meg-sticky-add-to-cart\n"
+"X-Generator: polib\n"
+
+#. Plugin Name of the plugin
+#: meg-sticky-add-to-cart.php
+msgid "MEG Sticky Add to Cart & Delivery Date for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: meg-sticky-add-to-cart.php
+msgid ""
+"Sticky add to cart bar, estimated delivery date, recently viewed products "
+"and a back to top button. Each one is switched on separately."
+msgstr ""
+"Sabit sepete ekle çubuğu, tahmini teslimat tarihi, son görüntülenen ürünler "
+"ve başa dön düğmesi. Her biri ayrı ayrı açılır."
+
+#. Author of the plugin
+#: meg-sticky-add-to-cart.php
+msgid "MEG Venture"
+msgstr ""
+
+#. Author URI of the plugin
+#: meg-sticky-add-to-cart.php
+msgid "https://megventure.com"
+msgstr ""
+
+#: includes/class-back-to-top.php:60
+msgid "Back to top"
+msgstr "Başa dön"
+
+#. translators: date format of the delivery estimate, see
+#. https://www.php.net/manual/datetime.format.php
+#: includes/class-delivery.php:238
+msgid "D, j M"
+msgstr "j F l"
+
+#. translators: %s: date.
+#: includes/class-delivery.php:243
+#, php-format
+msgid "Estimated delivery: %s"
+msgstr "Tahmini teslimat: %s"
+
+#. translators: 1: earliest date, 2: latest date.
+#: includes/class-delivery.php:247
+#, php-format
+msgid "Estimated delivery: %1$s – %2$s"
+msgstr "Tahmini teslimat: %1$s – %2$s"
+
+#: includes/class-delivery.php:266
+msgid "Extra preparation days"
+msgstr "Ek hazırlık günleri"
+
+#: includes/class-delivery.php:270
+msgid ""
+"Added to the preparation days of the delivery estimate, for example for made"
+" to order goods."
+msgstr ""
+"Teslimat tahminindeki hazırlık günlerine eklenir; örneğin siparişe özel "
+"üretilen ürünler için."
+
+#: includes/class-delivery.php:282
+msgid "Delivery estimate"
+msgstr "Teslimat tahmini"
+
+#: includes/class-delivery.php:284
+msgid "Do not show it for this product"
+msgstr "Bu ürün için gösterme"
+
+#: includes/class-delivery.php:306
+msgid "Extra preparation days must be a whole number from 0 to 365."
+msgstr "Ek hazırlık günleri 0 ile 365 arasında tam sayı olmalıdır."
+
+#: includes/class-recently-viewed.php:96
+msgid "Recently viewed"
+msgstr "Son görüntülenenler"
+
+#: includes/class-recently-viewed.php:97
+msgid "Clear list"
+msgstr "Listeyi temizle"
+
+#: includes/class-settings.php:73
+msgid "Sticky cart & delivery date"
+msgstr "Sabit sepet ve teslimat tarihi"
+
+#. translators: 1: field name, 2: lowest value, 3: highest value.
+#: includes/class-settings.php:97
+#, php-format
+msgid ""
+"%1$s must be a whole number from %2$d to %3$d. The previous value was kept."
+msgstr ""
+"%1$s, %2$d ile %3$d arasında bir tam sayı olmalıdır. Önceki değer korundu."
+
+#: includes/class-settings.php:108
+msgid ""
+"Enter the cut-off time as HH:MM, for example 14:00. The previous value was "
+"kept."
+msgstr ""
+"Sipariş kesim saatini HH:MM biçiminde girin, örneğin 14:00. Önceki değer "
+"korundu."
+
+#. translators: %s: the lines that were not understood.
+#: includes/class-settings.php:124
+#, php-format
+msgid "These holiday lines are not dates and were left out: %s"
+msgstr "Bu tatil satırları tarih değildir ve atlandı: %s"
+
+#: includes/class-settings.php:171
+msgid "Sticky add to cart bar"
+msgstr "Sabit sepete ekle çubuğu"
+
+#: includes/class-settings.php:171
+msgid ""
+"A bar at the bottom of the product page that appears once the visitor has "
+"scrolled past the add to cart button."
+msgstr ""
+"Ziyaretçi sepete ekle düğmesinin altına kaydırdığında ürün sayfasının "
+"altında beliren bir çubuk."
+
+#: includes/class-settings.php:172 includes/class-settings.php:186
+#: includes/class-settings.php:229 includes/class-settings.php:235
+msgid "Enable"
+msgstr "Etkinleştir"
+
+#: includes/class-settings.php:172
+msgid "Show the sticky bar on product pages"
+msgstr "Sabit çubuğu ürün sayfalarında göster"
+
+#: includes/class-settings.php:174
+msgid "Screens"
+msgstr "Ekranlar"
+
+#: includes/class-settings.php:179
+msgid "All screen sizes"
+msgstr "Tüm ekran boyutları"
+
+#: includes/class-settings.php:180
+msgid "Only screens up to 782 px wide"
+msgstr "Yalnızca 782 px genişliğe kadar olan ekranlar"
+
+#: includes/class-settings.php:185
+msgid "Estimated delivery date"
+msgstr "Tahmini teslimat tarihi"
+
+#: includes/class-settings.php:185
+msgid ""
+"Shown under the add to cart button of products that are shipped and in "
+"stock. It is an estimate from the rules below, not a promise from a carrier."
+" Every visitor sees the same dates: they do not change with the country, the"
+" shipping zone or the shipping method, so set the transit days for the "
+"slowest area you ship to, or say so in your shipping policy. The time zone "
+"is the one in Settings > General."
+msgstr ""
+"Gönderilen ve stokta olan ürünlerin sepete ekle düğmesinin altında "
+"gösterilir. Aşağıdaki kurallara göre yapılan bir tahmindir; bir kargo "
+"firmasının taahhüdü değildir. Tüm ziyaretçiler aynı tarihleri görür: ülkeye,"
+" gönderim bölgesine veya gönderim yöntemine göre değişmezler. Bu nedenle "
+"gönderim yaptığınız en yavaş bölge için transit süreyi girin ya da bunu "
+"gönderim politikanızda belirtin. Saat dilimi Ayarlar > Genel bölümündekidir."
+
+#: includes/class-settings.php:186
+msgid "Show an estimated delivery date"
+msgstr "Tahmini teslimat tarihini göster"
+
+#: includes/class-settings.php:188
+msgid "Order cut-off time"
+msgstr "Sipariş kesim saati"
+
+#: includes/class-settings.php:189
+msgid ""
+"Orders from this time on count from the next dispatch day. Format HH:MM."
+msgstr ""
+"Bu saatten sonra verilen siparişler bir sonraki gönderim gününden itibaren "
+"sayılır. Biçim HH:MM."
+
+#: includes/class-settings.php:199
+msgid "Days you send orders"
+msgstr "Siparişleri gönderdiğiniz günler"
+
+#: includes/class-settings.php:207
+msgid "Days parcels are delivered"
+msgstr "Paketlerin teslim edildiği günler"
+
+#: includes/class-settings.php:214
+msgid "Preparation days"
+msgstr "Hazırlık günleri"
+
+#: includes/class-settings.php:214
+msgid ""
+"Dispatch days needed before an order leaves. 0 sends orders placed before "
+"the cut-off the same day."
+msgstr ""
+"Siparişin çıkmadan önce gereken hazırlık gün sayısı. 0 olduğunda kesim "
+"saatinden önce verilen siparişler aynı gün gönderilir."
+
+#: includes/class-settings.php:215
+msgid "Shortest transit (days)"
+msgstr "En kısa transit (gün)"
+
+#: includes/class-settings.php:216
+msgid "Longest transit (days)"
+msgstr "En uzun transit (gün)"
+
+#: includes/class-settings.php:216
+msgid ""
+"If this is smaller than the shortest transit, the shortest transit is used."
+msgstr ""
+"Bu değer en kısa transit süresinden küçükse en kısa transit süresi "
+"kullanılır."
+
+#: includes/class-settings.php:218
+msgid "Holidays"
+msgstr "Tatiller"
+
+#: includes/class-settings.php:219
+msgid ""
+"One date per line. 2027-04-23 is one day, 12-25 repeats every year. Nothing "
+"is sent or delivered on these days."
+msgstr ""
+"Her satıra bir tarih. 2027-04-23 tek bir gündür, 12-25 her yıl tekrarlanır. "
+"Bu günlerde hiçbir gönderim veya teslimat yapılmaz."
+
+#: includes/class-settings.php:228
+msgid "Recently viewed products"
+msgstr "Son görüntülenen ürünler"
+
+#: includes/class-settings.php:228
+msgid ""
+"The list is kept in the browser of the visitor, not on your site. It also "
+"works with full page caching. Use the shortcode [megv_recently_viewed] to "
+"place it on other pages."
+msgstr ""
+"Liste ziyaretçinin tarayıcısında tutulur, sitenizde değil. Tam sayfa "
+"önbelleklemeyle de çalışır. Başka sayfalara yerleştirmek için "
+"[megv_recently_viewed] kısa kodunu kullanın."
+
+#: includes/class-settings.php:229
+msgid "Show recently viewed products"
+msgstr "Son görüntülenen ürünleri göster"
+
+#: includes/class-settings.php:230
+msgid "Product pages"
+msgstr "Ürün sayfaları"
+
+#: includes/class-settings.php:230
+msgid "Add the list to product pages automatically"
+msgstr "Listeyi ürün sayfalarına otomatik ekle"
+
+#: includes/class-settings.php:231
+msgid "Number of products"
+msgstr "Ürün sayısı"
+
+#: includes/class-settings.php:234
+msgid "Back to top button"
+msgstr "Başa dön düğmesi"
+
+#: includes/class-settings.php:235
+msgid "Show a back to top button"
+msgstr "Başa dön düğmesini göster"
+
+#: includes/class-settings.php:236
+msgid "Reading progress"
+msgstr "Okuma ilerlemesi"
+
+#: includes/class-settings.php:236
+msgid "Draw a ring around the button that fills as the page is read"
+msgstr "Sayfa okundukça dolan, düğmenin etrafında bir halka çiz"
+
+#: includes/class-settings.php:238
+msgid "Side"
+msgstr "Taraf"
+
+#: includes/class-settings.php:243
+msgid "Right"
+msgstr "Sağ"
+
+#: includes/class-settings.php:244
+msgid "Left"
+msgstr "Sol"
+
+#: includes/class-settings.php:247
+msgid "Appear after scrolling (px)"
+msgstr "Kaydırdıktan sonra görünür (px)"
+
+#: includes/class-settings.php:249
+msgid "Button colour"
+msgstr "Düğme rengi"
+
+#: includes/class-settings.php:256
+msgid "Arrow colour"
+msgstr "Ok rengi"
+
+#: includes/class-settings.php:264
+msgid "Uninstall"
+msgstr "Kaldırma"
+
+#: includes/class-settings.php:265
+msgid "Data"
+msgstr "Veriler"
+
+#: includes/class-settings.php:265
+msgid ""
+"Delete these settings and the delivery fields of products when the plugin is"
+" deleted"
+msgstr "Eklenti silindiğinde bu ayarları ve ürünlerin teslimat alanlarını sil"
+
+#: includes/class-settings.php:360
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: includes/class-settings.php:376
+msgid ""
+"If \"Recently viewed products\" is on, your browser keeps the numbers of the"
+" last products you opened (in local storage) and sends them to this shop to "
+"show the list. The shop does not store them. \"Clear list\" removes them."
+msgstr ""
+"«Son görüntülenen ürünler» açıksa tarayıcınız son açtığınız ürünlerin "
+"numaralarını (yerel depolamada) tutar ve listeyi göstermek için bu mağazaya "
+"gönderir. Mağaza bunları saklamaz. «Listeyi temizle» bunları siler."
+
+#: includes/class-sticky-bar.php:78
+msgid "Choose options"
+msgstr "Seçenekleri belirleyin"
+
+#: includes/class-sticky-bar.php:83
+msgid "Add to cart"
+msgstr "Sepete Ekle"
+
+#: meg-sticky-add-to-cart.php:182
+msgid ""
+"MEG Sticky Add to Cart & Delivery Date for WooCommerce needs WooCommerce to "
+"be installed and active."
+msgstr ""
+"MEG Sticky Add to Cart & Delivery Date for WooCommerce için WooCommerce "
+"yüklü ve etkin olmalıdır."

@@ -1,0 +1,66 @@
+.megv-sa-top {
+	position: fixed;
+	bottom: calc(16px + var(--megv-sa-top-offset, 0px) + env(safe-area-inset-bottom, 0px));
+	z-index: 81;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	width: 48px;
+	height: 48px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: var(--megv-sa-top-bg, #222);
+	color: var(--megv-sa-top-fg, #fff);
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+	cursor: pointer;
+}
+
+.megv-sa-top[hidden] {
+	display: none;
+}
+
+.megv-sa-top--right {
+	right: calc(16px + env(safe-area-inset-right, 0px));
+}
+
+.megv-sa-top--left {
+	left: calc(16px + env(safe-area-inset-left, 0px));
+}
+
+.megv-sa-top:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: -6px;
+}
+
+.megv-sa-top svg {
+	fill: none;
+	stroke: currentColor;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
+.megv-sa-top__arrow {
+	width: 22px;
+	height: 22px;
+	stroke-width: 2.4;
+}
+
+.megv-sa-top__ring {
+	position: absolute;
+	inset: 0;
+	width: 48px;
+	height: 48px;
+	stroke-width: 3;
+	stroke-dasharray: 100;
+	stroke-dashoffset: 100;
+	transform: rotate(-90deg);
+}
+
+@media print {
+	.megv-sa-top {
+		display: none;
+	}
+}

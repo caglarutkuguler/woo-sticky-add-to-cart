@@ -1,0 +1,4 @@
+*** MEG Sticky Add to Cart & Delivery Date for WooCommerce Changelog ***
+
+2026-12-27 - version 1.0.0
+* New - First release.

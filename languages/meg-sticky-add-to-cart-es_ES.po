@@ -1,0 +1,359 @@
+# Copyright (C) 2026 MEG Venture
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MEG Sticky Add to Cart & Delivery Date for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/meg-sticky-add-to-cart\n"
+"POT-Creation-Date: 2026-12-27T03:25:08+03:00\n"
+"PO-Revision-Date: 2026-12-27 00:32+0300\n"
+"Last-Translator: MEG Venture\n"
+"Language-Team: es_ES\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: meg-sticky-add-to-cart\n"
+"X-Generator: polib\n"
+
+#. Plugin Name of the plugin
+#: meg-sticky-add-to-cart.php
+msgid "MEG Sticky Add to Cart & Delivery Date for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: meg-sticky-add-to-cart.php
+msgid ""
+"Sticky add to cart bar, estimated delivery date, recently viewed products "
+"and a back to top button. Each one is switched on separately."
+msgstr ""
+"Barra fija de añadir al carrito, fecha estimada de entrega, productos vistos"
+" recientemente y botón de volver arriba. Cada función se activa por "
+"separado."
+
+#. Author of the plugin
+#: meg-sticky-add-to-cart.php
+msgid "MEG Venture"
+msgstr ""
+
+#. Author URI of the plugin
+#: meg-sticky-add-to-cart.php
+msgid "https://megventure.com"
+msgstr ""
+
+#: includes/class-back-to-top.php:60
+msgid "Back to top"
+msgstr "Volver arriba"
+
+#. translators: date format of the delivery estimate, see
+#. https://www.php.net/manual/datetime.format.php
+#: includes/class-delivery.php:238
+msgid "D, j M"
+msgstr "D, j M"
+
+#. translators: %s: date.
+#: includes/class-delivery.php:243
+#, php-format
+msgid "Estimated delivery: %s"
+msgstr "Entrega estimada: %s"
+
+#. translators: 1: earliest date, 2: latest date.
+#: includes/class-delivery.php:247
+#, php-format
+msgid "Estimated delivery: %1$s – %2$s"
+msgstr "Entrega estimada: %1$s – %2$s"
+
+#: includes/class-delivery.php:266
+msgid "Extra preparation days"
+msgstr "Días de preparación adicionales"
+
+#: includes/class-delivery.php:270
+msgid ""
+"Added to the preparation days of the delivery estimate, for example for made"
+" to order goods."
+msgstr ""
+"Se suma a los días de preparación de la estimación de entrega, por ejemplo "
+"para productos fabricados bajo pedido."
+
+#: includes/class-delivery.php:282
+msgid "Delivery estimate"
+msgstr "Estimación de entrega"
+
+#: includes/class-delivery.php:284
+msgid "Do not show it for this product"
+msgstr "No mostrarlo para este producto"
+
+#: includes/class-delivery.php:306
+msgid "Extra preparation days must be a whole number from 0 to 365."
+msgstr ""
+"Los días de preparación adicionales deben ser un número entero de 0 a 365."
+
+#: includes/class-recently-viewed.php:96
+msgid "Recently viewed"
+msgstr "Vistos recientemente"
+
+#: includes/class-recently-viewed.php:97
+msgid "Clear list"
+msgstr "Vaciar lista"
+
+#: includes/class-settings.php:73
+msgid "Sticky cart & delivery date"
+msgstr "Carrito fijo y fecha de entrega"
+
+#. translators: 1: field name, 2: lowest value, 3: highest value.
+#: includes/class-settings.php:97
+#, php-format
+msgid ""
+"%1$s must be a whole number from %2$d to %3$d. The previous value was kept."
+msgstr ""
+"%1$s debe ser un número entero de %2$d a %3$d. Se ha mantenido el valor "
+"anterior."
+
+#: includes/class-settings.php:108
+msgid ""
+"Enter the cut-off time as HH:MM, for example 14:00. The previous value was "
+"kept."
+msgstr ""
+"Introduce la hora límite como HH:MM, por ejemplo 14:00. Se ha mantenido el "
+"valor anterior."
+
+#. translators: %s: the lines that were not understood.
+#: includes/class-settings.php:124
+#, php-format
+msgid "These holiday lines are not dates and were left out: %s"
+msgstr "Estas líneas de festivos no son fechas y se han omitido: %s"
+
+#: includes/class-settings.php:171
+msgid "Sticky add to cart bar"
+msgstr "Barra fija de añadir al carrito"
+
+#: includes/class-settings.php:171
+msgid ""
+"A bar at the bottom of the product page that appears once the visitor has "
+"scrolled past the add to cart button."
+msgstr ""
+"Una barra en la parte inferior de la página del producto que aparece cuando "
+"el visitante ha pasado de largo el botón de añadir al carrito."
+
+#: includes/class-settings.php:172 includes/class-settings.php:186
+#: includes/class-settings.php:229 includes/class-settings.php:235
+msgid "Enable"
+msgstr "Activar"
+
+#: includes/class-settings.php:172
+msgid "Show the sticky bar on product pages"
+msgstr "Mostrar la barra fija en las páginas de producto"
+
+#: includes/class-settings.php:174
+msgid "Screens"
+msgstr "Pantallas"
+
+#: includes/class-settings.php:179
+msgid "All screen sizes"
+msgstr "Todos los tamaños de pantalla"
+
+#: includes/class-settings.php:180
+msgid "Only screens up to 782 px wide"
+msgstr "Solo pantallas de hasta 782 px de ancho"
+
+#: includes/class-settings.php:185
+msgid "Estimated delivery date"
+msgstr "Fecha de entrega estimada"
+
+#: includes/class-settings.php:185
+msgid ""
+"Shown under the add to cart button of products that are shipped and in "
+"stock. It is an estimate from the rules below, not a promise from a carrier."
+" Every visitor sees the same dates: they do not change with the country, the"
+" shipping zone or the shipping method, so set the transit days for the "
+"slowest area you ship to, or say so in your shipping policy. The time zone "
+"is the one in Settings > General."
+msgstr ""
+"Se muestra debajo del botón de añadir al carrito de los productos que se "
+"envían y están en stock. Es una estimación según las reglas siguientes, no "
+"una promesa de una empresa de transporte. Todos los visitantes ven las "
+"mismas fechas: no cambian según el país, la zona de envío o el método de "
+"envío, así que indique los días de tránsito para la zona más lenta a la que "
+"envía o dígalo en su política de envío. La zona horaria es la de Ajustes > "
+"General."
+
+#: includes/class-settings.php:186
+msgid "Show an estimated delivery date"
+msgstr "Mostrar una fecha de entrega estimada"
+
+#: includes/class-settings.php:188
+msgid "Order cut-off time"
+msgstr "Hora límite de pedido"
+
+#: includes/class-settings.php:189
+msgid ""
+"Orders from this time on count from the next dispatch day. Format HH:MM."
+msgstr ""
+"Los pedidos realizados a partir de esta hora cuentan desde el siguiente día "
+"de envío. Formato HH:MM."
+
+#: includes/class-settings.php:199
+msgid "Days you send orders"
+msgstr "Días en que envía pedidos"
+
+#: includes/class-settings.php:207
+msgid "Days parcels are delivered"
+msgstr "Días de entrega de paquetes"
+
+#: includes/class-settings.php:214
+msgid "Preparation days"
+msgstr "Días de preparación"
+
+#: includes/class-settings.php:214
+msgid ""
+"Dispatch days needed before an order leaves. 0 sends orders placed before "
+"the cut-off the same day."
+msgstr ""
+"Días de preparación que se necesitan antes de que salga un pedido. Con 0, "
+"los pedidos realizados antes de la hora límite salen el mismo día."
+
+#: includes/class-settings.php:215
+msgid "Shortest transit (days)"
+msgstr "Tránsito más corto (días)"
+
+#: includes/class-settings.php:216
+msgid "Longest transit (days)"
+msgstr "Tránsito más largo (días)"
+
+#: includes/class-settings.php:216
+msgid ""
+"If this is smaller than the shortest transit, the shortest transit is used."
+msgstr ""
+"Si este valor es menor que el tránsito más corto, se usa el tránsito más "
+"corto."
+
+#: includes/class-settings.php:218
+msgid "Holidays"
+msgstr "Festivos"
+
+#: includes/class-settings.php:219
+msgid ""
+"One date per line. 2027-04-23 is one day, 12-25 repeats every year. Nothing "
+"is sent or delivered on these days."
+msgstr ""
+"Una fecha por línea. 2027-04-23 es un día concreto; 12-25 se repite cada "
+"año. Ese día no se envía ni se entrega nada."
+
+#: includes/class-settings.php:228
+msgid "Recently viewed products"
+msgstr "Productos vistos recientemente"
+
+#: includes/class-settings.php:228
+msgid ""
+"The list is kept in the browser of the visitor, not on your site. It also "
+"works with full page caching. Use the shortcode [megv_recently_viewed] to "
+"place it on other pages."
+msgstr ""
+"La lista se guarda en el navegador del visitante, no en su sitio. También "
+"funciona con la caché de página completa. Use el shortcode "
+"[megv_recently_viewed] para colocarla en otras páginas."
+
+#: includes/class-settings.php:229
+msgid "Show recently viewed products"
+msgstr "Mostrar productos vistos recientemente"
+
+#: includes/class-settings.php:230
+msgid "Product pages"
+msgstr "Páginas de producto"
+
+#: includes/class-settings.php:230
+msgid "Add the list to product pages automatically"
+msgstr "Añadir la lista automáticamente a las páginas de producto"
+
+#: includes/class-settings.php:231
+msgid "Number of products"
+msgstr "Número de productos"
+
+#: includes/class-settings.php:234
+msgid "Back to top button"
+msgstr "Botón de volver arriba"
+
+#: includes/class-settings.php:235
+msgid "Show a back to top button"
+msgstr "Mostrar un botón de volver arriba"
+
+#: includes/class-settings.php:236
+msgid "Reading progress"
+msgstr "Progreso de lectura"
+
+#: includes/class-settings.php:236
+msgid "Draw a ring around the button that fills as the page is read"
+msgstr ""
+"Dibuja un anillo alrededor del botón que se llena a medida que se lee la "
+"página"
+
+#: includes/class-settings.php:238
+msgid "Side"
+msgstr "Lado"
+
+#: includes/class-settings.php:243
+msgid "Right"
+msgstr "Derecha"
+
+#: includes/class-settings.php:244
+msgid "Left"
+msgstr "Izquierda"
+
+#: includes/class-settings.php:247
+msgid "Appear after scrolling (px)"
+msgstr "Aparece tras desplazarse (px)"
+
+#: includes/class-settings.php:249
+msgid "Button colour"
+msgstr "Color del botón"
+
+#: includes/class-settings.php:256
+msgid "Arrow colour"
+msgstr "Color de la flecha"
+
+#: includes/class-settings.php:264
+msgid "Uninstall"
+msgstr "Desinstalar"
+
+#: includes/class-settings.php:265
+msgid "Data"
+msgstr "Datos"
+
+#: includes/class-settings.php:265
+msgid ""
+"Delete these settings and the delivery fields of products when the plugin is"
+" deleted"
+msgstr ""
+"Eliminar estos ajustes y los campos de entrega de los productos al borrar el"
+" plugin"
+
+#: includes/class-settings.php:360
+msgid "Settings"
+msgstr "Ajustes"
+
+#: includes/class-settings.php:376
+msgid ""
+"If \"Recently viewed products\" is on, your browser keeps the numbers of the"
+" last products you opened (in local storage) and sends them to this shop to "
+"show the list. The shop does not store them. \"Clear list\" removes them."
+msgstr ""
+"Si «Productos vistos recientemente» está activado, su navegador guarda los "
+"números de los últimos productos que abrió (en el almacenamiento local) y "
+"los envía a esta tienda para mostrar la lista. La tienda no los guarda. "
+"«Vaciar lista» los elimina."
+
+#: includes/class-sticky-bar.php:78
+msgid "Choose options"
+msgstr "Elegir opciones"
+
+#: includes/class-sticky-bar.php:83
+msgid "Add to cart"
+msgstr "Añadir al carrito"
+
+#: meg-sticky-add-to-cart.php:182
+msgid ""
+"MEG Sticky Add to Cart & Delivery Date for WooCommerce needs WooCommerce to "
+"be installed and active."
+msgstr ""
+"MEG Sticky Add to Cart & Delivery Date for WooCommerce necesita que "
+"WooCommerce esté instalado y activo."

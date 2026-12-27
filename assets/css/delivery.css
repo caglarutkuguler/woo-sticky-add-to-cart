@@ -1,0 +1,8 @@
+.megv-sa-delivery {
+	clear: both;
+	margin: 0.75em 0;
+}
+
+.megv-sa-delivery[hidden] {
+	display: none;
+}
