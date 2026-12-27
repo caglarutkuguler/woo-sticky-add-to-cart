@@ -5,4 +5,9 @@ _Only customer-relevant changes are listed. Internal refactoring, tests and hous
 ## 1.0.0 — 2026-12-27
 
 ### New
-- First release: sticky add to cart bar, estimated delivery date, recently viewed products, back to top button
+- Initial release
+- Sticky add to cart bar
+- Estimated delivery date
+- Recently viewed products
+- Back to top button
+- Interface in English, German, Spanish, French, Italian, Dutch, Polish, Portuguese and Turkish
