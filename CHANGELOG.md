@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.1 — 2026-12-28
+
+### Fixed
+
+- The sticky add to cart bar and the back to top button no longer end up under, or on top of, cookie notices, chat buttons, chat greeting bubbles or call buttons near the bottom of the screen
+- Beside a chat or call button in a corner the bar becomes narrower and stays at the bottom of the screen instead of moving far up
+- Decoration such as falling snow does not move the bar
+- On phones and tablets the bar stays on the visible screen when a page is slightly wider than it
+- The bar is not shown while a popup, window or menu covers the page
+
 ## 1.0.0 — 2026-12-27
 
 ### Added

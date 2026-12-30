@@ -1,4 +1,9 @@
 *** MEG Sticky Add to Cart & Delivery Date for WooCommerce Changelog ***
 
+2026-12-28 - version 1.0.1
+* Fix - The sticky bar and the back to top button stay clear of cookie notices, chat buttons and bubbles and call buttons, also on phones and tablets.
+* Tweak - Beside a corner button the bar becomes narrower and stays at the bottom.
+* Fix - The bar is not shown while a popup, window or menu covers the page.
+
 2026-12-27 - version 1.0.0
 * New - First release.

@@ -20,21 +20,10 @@
 			return;
 		}
 
-		var width = root.clientWidth;
-		var right = button.classList.contains( 'megv-sa-top--right' );
-		var centre = right ? width - 40 : 40;
-		var other = dock.taken( [ centre - 20, centre, centre + 20 ] );
 		var bar = parseInt( root.style.getPropertyValue( '--megv-sa-bar-height' ), 10 ) || 0;
-		var offset = Math.max( other, bar );
-		button.style.setProperty( '--megv-sa-top-offset', offset + 'px' );
-		for ( var round = 0; round < 3; round++ ) {
-			var rect = button.getBoundingClientRect();
-			var top = dock.under( rect );
-			if ( null === top ) {
-				break;
-			}
-			offset += Math.ceil( rect.bottom - top ) + 8;
-			button.style.setProperty( '--megv-sa-top-offset', offset + 'px' );
+		if ( ! dock.placeCorner( button, bar ) ) {
+			button.hidden = true;
+			return;
 		}
 
 		if ( circle ) {

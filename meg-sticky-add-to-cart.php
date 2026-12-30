@@ -2,7 +2,7 @@
 /**
  * Plugin Name:          MEG Sticky Add to Cart & Delivery Date for WooCommerce
  * Description:          Sticky add to cart bar, estimated delivery date, recently viewed products and a back to top button. Each one is switched on separately.
- * Version:              1.0.0
+ * Version:              1.0.1
  * Requires at least:    7.1
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -22,7 +22,7 @@ namespace Megventure\Woo\StickyAddToCart;
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MEGV_SA_VERSION', '1.0.0' );
+define( 'MEGV_SA_VERSION', '1.0.1' );
 define( 'MEGV_SA_FILE', __FILE__ );
 define( 'MEGV_SA_PATH', plugin_dir_path( __FILE__ ) );
 
@@ -100,22 +100,28 @@ function enqueue_feature( $name, $depends = array() ) {
 }
 
 /**
- * Register the script that keeps fixed elements clear of other things at the bottom of the screen.
+ * Register the scripts that keep fixed elements clear of other things at the bottom of the screen:
+ * the common core (dock.js) and what WooCommerce needs of it.
  *
  * @return string Script handle.
  */
 function dock_script() {
-	$path = 'assets/js/dock.js';
-	wp_register_script(
-		'megv-sa-dock',
-		plugins_url( $path, MEGV_SA_FILE ),
-		array(),
-		asset_version( $path ),
-		array(
-			'in_footer' => true,
-			'strategy'  => 'defer',
-		)
+	$scripts = array(
+		'megv-sa-dock-core' => array( 'assets/js/dock.js', array() ),
+		'megv-sa-dock'      => array( 'assets/js/woo-dock.js', array( 'megv-sa-dock-core' ) ),
 	);
+	foreach ( $scripts as $handle => $script ) {
+		wp_register_script(
+			$handle,
+			plugins_url( $script[0], MEGV_SA_FILE ),
+			$script[1],
+			asset_version( $script[0] ),
+			array(
+				'in_footer' => true,
+				'strategy'  => 'defer',
+			)
+		);
+	}
 
 	return 'megv-sa-dock';
 }

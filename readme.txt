@@ -4,7 +4,7 @@ Tags: sticky add to cart, delivery date, estimated delivery, recently viewed, wo
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -68,7 +68,9 @@ The recently viewed list stays in the visitor's browser. To show it, the browser
 
 = A chat bubble or cookie notice covers the bar =
 
-The bar looks at what is fixed at the bottom of the screen and stands above it. It cannot recognise every notice; a layer that covers half of the screen or more is left alone.
+The bar stays at the bottom of the screen and keeps clear of the elements that float there, such as cookie notices, chat buttons and their greeting bubbles, call buttons and announcement bars. Beside a button in a corner it becomes narrower; above a notice that spans the whole width it stands on the notice; when neither is enough it moves up a little. When there is no free place, or while a popup, menu or other layer covers the page, the bar is not shown and the add to cart button of the product page remains. Other plugins' elements are only measured, never moved or hidden.
+
+After placing the bar it checks that the button, the name and the price can really be reached; when they cannot, the bar is not shown. A widget inside a closed shadow root may not be recognised. A widget that keeps moving out of the way of the bar can make the bar rest for a few seconds.
 
 = Does the delivery date take the customer's country into account? =
 
@@ -82,6 +84,11 @@ No. See the limits above.
 4. Settings.
 
 == Changelog ==
+
+= 1.0.1 =
+* Fix: the sticky bar and the back to top button no longer end up under, or on top of, cookie notices, chat buttons, chat greeting bubbles or call buttons near the bottom of the screen, also on phones and tablets.
+* Beside a button in a corner the bar becomes narrower and stays at the bottom of the screen.
+* The bar is not shown while a popup or menu covers the page.
 
 = 1.0.0 =
 * First release.

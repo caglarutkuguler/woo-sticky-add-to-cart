@@ -127,25 +127,42 @@
 			updateLabel( form );
 		}
 
-		bar.hidden = ! show;
 		var offset = 0;
+		var tall = 0;
 		if ( show ) {
-			var width = document.documentElement.clientWidth;
-			offset = dock.taken( [ width * 0.1, width * 0.5, width * 0.9 ] );
-			bar.style.bottom = offset + 'px';
+			// Lifted clear of everything else that floats; null when there is no free place or a
+			// dialog is open, and the button of the product page remains.
+			bar.hidden = false;
+			var place = dock.place( bar );
+			if ( null === place ) {
+				show = false;
+			} else {
+				offset = place;
+				tall = bar.offsetHeight;
+			}
 		}
-		var height = show ? bar.offsetHeight + offset : 0;
+		bar.hidden = ! show;
+
+		var height = show ? tall + offset : 0;
 		var previous = document.documentElement.style.getPropertyValue( '--megv-sa-bar-height' );
 		if ( previous !== height + 'px' ) {
 			document.documentElement.style.setProperty( '--megv-sa-bar-height', height + 'px' );
 		}
-		// Room below the footer so that the bar never covers the last lines of the page.
-		if ( show && ! spacer ) {
-			spacer = document.createElement( 'div' );
-			spacer.className = 'megv-sa-bar-spacer';
-			spacer.setAttribute( 'aria-hidden', 'true' );
-			spacer.style.height = bar.offsetHeight + 'px';
-			document.body.appendChild( spacer );
+		// Room below the footer so that the bar never covers the last lines of the page. Padding
+		// that another plugin already added for its own bar is not added twice.
+		if ( show ) {
+			if ( ! spacer ) {
+				spacer = document.createElement( 'div' );
+				spacer.className = 'megv-sa-bar-spacer';
+				spacer.setAttribute( 'data-megv-sa', 'spacer' );
+				spacer.setAttribute( 'aria-hidden', 'true' );
+				document.body.appendChild( spacer );
+			}
+			var padding = parseFloat( window.getComputedStyle( document.body ).paddingBottom ) || 0;
+			var room = tall + Math.max( 0, offset - padding ) + 'px';
+			if ( spacer.style.height !== room ) {
+				spacer.style.height = room;
+			}
 		}
 	}
 
